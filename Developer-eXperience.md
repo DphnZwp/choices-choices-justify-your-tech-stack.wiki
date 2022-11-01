@@ -19,3 +19,6 @@ Svelte was het er niet mee eens dat je alleen met virtuele DOM geweldige prestat
 - Svelte heeft ook verschillende manieren om met [staatsbeheer](https://blog.devgenius.io/state-management-in-svelte-b045213c9138) om te gaan die je kunt gebruiken.
 - Svelte is lighter. Door zijn omvang laadt de webapplicatie sneller, is de responsiviteit feilloos en worden de bandbreedtekosten verlaagd.
 - Svelte biedt snellere webontwikkeling. De gegenereerde code is leesbaarder, eenvoudiger en veel korter dan die van React. U kunt vergelijkbare resultaten behalen met minder code, zonder de angst om de kwaliteit in gevaar te brengen. Dit betekent op zijn beurt dat het project gemakkelijk te onderhouden en nog gemakkelijker te debuggen is. En als er nieuwe teamleden aan het Svelte-project worden toegevoegd, kunnen ze snel begrijpen wat er gebeurt en meteen aan de slag gaan.
+
+## Conclusie
+Ik vind zelf Svelte beter dan React, omdat je voor je projecten om een kleinere bundelgrootte, onderhoudbare code en uitzonderlijke prestaties kan bereiken zonder de VDOM. Door de eenvoud van het framework stelt Svelte ontwikkelaars in staat om sneller een website voor te bereiden. Het grootste nadeel is dat de Svelte community nog erg klein is vergeleken React, dus je kan er minder banen in vinden dan React of andere frameworks.
