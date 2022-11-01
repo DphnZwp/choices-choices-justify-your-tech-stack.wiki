@@ -1,10 +1,11 @@
 ## React
 React is de meest geliefde en meest gebruikte framework volgens de [state of frontend](https://tsh.io/state-of-frontend/) en veel andere surveys. Ik was erg nieuwschierig waarom het zo populair is, daarom ben ik erg blij dat ik dit framework gekozen heb. Ik was ook erg geïnteresseerd in de framework Next, omdat dat `ssr` heeft.
 
+Zowel Sveltekit als React.js zijn op componenten gebaseerde JavaScript-frameworks voor de ontwikkeling van webapplicaties. Hun belangrijkste verschil is dat Svelte geen virtuele DOM gebruikt. Het compileert je code tijdens het bouwen tot vanilla JavaScript, terwijl React je code tijdens runtime interpreteert.
+
 ### Voordelen van React
 - **Virtual DOM** is de winnende kaart van React en een van de belangrijkste functies, verantwoordelijk voor verbeterde prestaties. Het was zo goed dat het Vue sterk inspireerde.
 - React heeft een **enorme community** van ontwikkelaars over de hele wereld. Zakelijk gezien is de beschikbaarheid van een aanzienlijk aantal competente React.js-ontwikkelaars over de hele wereld een van de belangrijkste voordelen die je in jeproject kan gebruiken.
-- Herbruikbare componenten
 
 ### Wat is Virtual DOM?
 Het is een virtuele weergave van het documentobjectmodel dat dient als tijdelijke geheugenopslag voor alle wijzigingen die in de gebruikersinterface zijn aangebracht.
