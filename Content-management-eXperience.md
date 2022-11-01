@@ -1,3 +1,6 @@
+## Inleiding
+Justin heeft in vorige sprint ons geadviseerd om Hygraph te gebruiken. Daarom wil heb ik in deze sprint Hygraph gekozen om het uit te proberen.
+
 ## Wat is Hygraph?
 Hygraph helpt bedrijven bij het integreren van alle bestaande services om content vanuit één bron te leveren. Het biedt ook directe GraphQL-content-API's om content op verschillende platforms te creëren, te verenigen, te verrijken en te leveren.
 
