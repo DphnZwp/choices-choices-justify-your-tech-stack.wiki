@@ -1,0 +1,2 @@
+## Conclusie 
+Performance is erg belangrijk voor de doelgroep van Ilojo Bar. Daarom vind ik dat Sveltekit beter is dan React voor Ilojo Bar. Hygraph en Prismic zijn allebij goede oplossingen voor Ilojo Bar. Ik vind zelf Hygraph fijner om te gebruiken, omdat je dan specifieke data uit de CMS kan halen door middel van queries. 
