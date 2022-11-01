@@ -12,4 +12,4 @@ Vraag wat je nodig hebt met GraphQL, zonder meerdere round-trips naar de content
 Het GraphQL-type systeem helpt ervoor te zorgen dat je queries geldig zijn op het moment van ontwikkeling. Dit bespaart u de frustratie van ongeldige queries en verhoogt uw productiviteit. Ook zijn er hierdoor weinig foutmeldingen.
 
 ## Conclusie
-Wat ik fijn vind van Hygraph is dat je specifieke data kan gebruiken in je code. Ook vind ik het makkelijker om een loading state te maken dan Prismic. 
+Wat ik fijn vind van Hygraph is dat je specifieke data kan gebruiken in je code. Ook vind ik het makkelijker om een loading state te maken vergeleken met Prismic. 
