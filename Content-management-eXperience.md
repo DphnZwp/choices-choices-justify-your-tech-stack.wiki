@@ -1,4 +1,4 @@
-## Inleiding
+## Waarom Hygraph?
 Justin heeft in vorige sprint ons geadviseerd om Hygraph te gebruiken. Daarom wil heb ik in deze sprint Hygraph gekozen om het uit te proberen.
 
 ## Wat is Hygraph?
