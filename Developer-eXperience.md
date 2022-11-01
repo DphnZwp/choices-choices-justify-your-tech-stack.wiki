@@ -6,6 +6,7 @@ Zowel Sveltekit als React.js zijn op componenten gebaseerde JavaScript-framework
 ### Voordelen van React
 - **Virtual DOM** is de winnende kaart van React en een van de belangrijkste functies, verantwoordelijk voor verbeterde prestaties. Het was zo goed dat het Vue sterk inspireerde.
 - React heeft een **enorme community** van ontwikkelaars over de hele wereld. Zakelijk gezien is de beschikbaarheid van een aanzienlijk aantal competente React.js-ontwikkelaars over de hele wereld een van de belangrijkste voordelen die je in jeproject kan gebruiken.
+- Testen Functionaliteit. De React Developer Tools zijn ontworpen als Chrome- en Firefox-dev-extensie en stellen je in staat om de React-componenthiërarchieën in de virtuele DOM te inspecteren. Het stelt je ook in staat om bepaalde componenten te selecteren en hun huidige rekwisieten en staat te onderzoeken en te bewerken.
 
 ### Wat is Virtual DOM?
 Het is een virtuele weergave van het documentobjectmodel dat dient als tijdelijke geheugenopslag voor alle wijzigingen die in de gebruikersinterface zijn aangebracht.
