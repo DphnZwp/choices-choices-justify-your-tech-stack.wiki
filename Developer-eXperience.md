@@ -7,7 +7,6 @@ React is de meest geliefde en meest gebruikte framework volgens de [state of fro
 - Herbruikbare componenten
 
 ### Wat is Virtual DOM?
-
 Het is een virtuele weergave van het documentobjectmodel dat dient als tijdelijke geheugenopslag voor alle wijzigingen die in de gebruikersinterface zijn aangebracht.
 
 Met de echte DOM zou elke wijziging een update activeren, waardoor de web-apps worden vertraagd. Virtuele DOM daarentegen vertraagt dat proces totdat het de meest efficiënte manier vindt om de echte DOM bij te werken en weer te geven, ook wel het afstemmingsproces of diffing genoemd.
@@ -15,5 +14,7 @@ Met de echte DOM zou elke wijziging een update activeren, waardoor de web-apps w
 Svelte was het er niet mee eens dat je alleen met virtuele DOM geweldige prestaties kunt bereiken, en het is erin geslaagd om het te bewijzen. Diffing, hoewel het effectief kan zijn, vereist nog steeds veel werk. Dus Svelte besloot dat helemaal over te slaan.
 
 ## Svelte
-- Svelte heeft niet zoveel tools van derden nodig
-- 
+- Svelte heeft **niet zoveel tools van derden** nodig vergeleken React. React, een zeer lichtgewicht bibliotheek die alleen op de weergavelaag is gericht, vereist tools van derden voor zaken als statusbeheer of om geweldige animaties te maken. Dit is niet per se een slechte zaak - voor kleine projecten met weinig functies is het misschien wel perfect. Toch is het vermeldenswaard dat Svelte ingebouwde effecten, overgangen en animaties heeft die de grootte van uw app niet vergroten - wat een direct resultaat is van codecompilatie. Svelte laadt alleen de benodigde onderdelen.
+- Svelte heeft ook verschillende manieren om met [staatsbeheer](https://blog.devgenius.io/state-management-in-svelte-b045213c9138) om te gaan die je kunt gebruiken.
+- Svelte is lighter. Door zijn omvang laadt de webapplicatie sneller, is de responsiviteit feilloos en worden de bandbreedtekosten verlaagd.
+- Svelte biedt snellere webontwikkeling. De gegenereerde code is leesbaarder, eenvoudiger en veel korter dan die van React. U kunt vergelijkbare resultaten behalen met minder code, zonder de angst om de kwaliteit in gevaar te brengen. Dit betekent op zijn beurt dat het project gemakkelijk te onderhouden en nog gemakkelijker te debuggen is. En als er nieuwe teamleden aan het Svelte-project worden toegevoegd, kunnen ze snel begrijpen wat er gebeurt en meteen aan de slag gaan.
