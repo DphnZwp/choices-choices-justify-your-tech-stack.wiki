@@ -27,3 +27,4 @@ Svelte is erg snel vergeleken React dit komt, omdat Sveltekit Vite gebruikt. Vit
 Bij de accessibility merk ik niet veel verschil. Het is alleen dat je bij React meer code schrijft dan Svelte, waardoor je meer code moet controleren voor de a11y checklist.
 
 ## Conclusie
+Performance is erg belangrijk voor de doelgroep van Ilojo Bar. Daarom vind ik dat Sveltekit beter is dan React als het gaat om gebruikerservaring.
