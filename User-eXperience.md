@@ -1,10 +1,13 @@
 ## Performance testen
 Svelte is sneller en heeft een betere performance dan React.
 ### React
-![performance react](https://user-images.githubusercontent.com/69635977/199452666-44a94c4f-b5d1-4fd2-b60c-dbac31e6c680.png)
+![lighthouse react](https://user-images.githubusercontent.com/69635977/199460583-801921f2-a66b-4732-abb7-8b3d41aa0f4b.png)
+
 ![network react](https://user-images.githubusercontent.com/69635977/199452764-931af306-7e62-4a53-97ab-64d0384a257c.png)
 
 ### Svelte
+![Schermafbeelding 2022-11-02 105848](https://user-images.githubusercontent.com/69635977/199460617-f94fe056-e6f9-42ee-9a09-e110a5bd12b6.png)
+
 ![network svelte](https://user-images.githubusercontent.com/69635977/199454114-cb8614ec-fd37-4149-bf74-0dd60b433de3.png)
 
 ### React JavaScript bestanden
